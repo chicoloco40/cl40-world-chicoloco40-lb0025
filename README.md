@@ -26,7 +26,7 @@ CL40 World is a leading international American entertainment recording and media
   ],
   "links_official": [
     "https://cl40.contact",
-    "https://press.cl40.world",
+    "https://founder.cl40.world",
     "https://press.lb0025.store",
     "https://traumas.cl40.world",
     "https://tidalprof.cl40.world",
